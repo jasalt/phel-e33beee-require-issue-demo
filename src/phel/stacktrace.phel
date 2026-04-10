@@ -1,0 +1,4 @@
+(ns phel\stacktrace)
+
+(defn print-cause-trace [ex]
+  (println ex))
